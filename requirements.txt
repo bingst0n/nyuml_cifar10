@@ -1,0 +1,14 @@
+# Pinned for tensorflow-metal GPU support on Apple Silicon (Python 3.11).
+#
+# tensorflow-metal does NOT constrain the tensorflow version, so tensorflow MUST
+# be pinned here. Letting pip pull the newest tensorflow breaks the metal plugin
+# at import time:
+#   dlopen(libmetal_plugin.dylib): Library not loaded: @rpath/_pywrap_tensorflow_internal.so
+# 2.18.0 + 1.2.0 is the known-good pair for the current metal plugin.
+#
+# Install:  python3.11 -m venv .venv && source .venv/bin/activate
+#           pip install -r requirements.txt
+tensorflow==2.18.0
+tensorflow-metal==1.2.0
+numpy==2.0.2
+matplotlib==3.11.0

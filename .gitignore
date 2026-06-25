@@ -1,2 +1,6 @@
-/demo_syntaxes/
-/.venv/
+demo_syntaxes/
+.venv/
+.claude/
+__pycache__/
+test.py
+.DS_Store
